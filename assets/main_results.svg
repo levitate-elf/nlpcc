@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760" role="img" aria-labelledby="title desc">
+  <title id="title">Main ALFWorld Performance</title>
+  <desc id="desc">ALFWorld success rates averaged over three random seeds for closed-source baselines, prompting baselines, reinforcement-learning baselines, and the proposed method.</desc>
+  <rect width="1180" height="760" fill="#ffffff"/>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #151515; }
+    .title { font-size: 24px; font-weight: 700; }
+    .note { font-size: 15px; fill: #444; }
+    .head { font-size: 16px; font-weight: 700; }
+    .subhead { font-size: 16px; font-style: italic; }
+    .cell { font-size: 14px; }
+    .bold { font-weight: 700; }
+    .small { font-size: 12px; fill: #555; }
+    .grid { stroke: #d8d8d8; stroke-width: 1; }
+    .rule { stroke: #222; stroke-width: 1.4; }
+    .section { fill: #f4f4f4; }
+    .highlight { fill: #e7e7e7; }
+  </style>
+
+  <text x="40" y="42" class="title">Main Results on ALFWorld</text>
+  <text x="40" y="68" class="note">Success rates (%) are averaged over three random seeds. The table reports six ALFWorld task types and the overall average.</text>
+
+  <line x1="40" y1="92" x2="1140" y2="92" class="rule"/>
+  <text x="58" y="119" class="head">Type</text>
+  <text x="202" y="119" class="head">Method</text>
+  <text x="456" y="119" class="head">Pick</text>
+  <text x="546" y="119" class="head">Look</text>
+  <text x="636" y="119" class="head">Clean</text>
+  <text x="726" y="119" class="head">Heat</text>
+  <text x="816" y="119" class="head">Cool</text>
+  <text x="906" y="119" class="head">Pick2</text>
+  <text x="996" y="119" class="head">All</text>
+  <line x1="40" y1="135" x2="1140" y2="135" class="rule"/>
+
+  <rect x="40" y="136" width="1100" height="30" class="section"/>
+  <text x="517" y="157" text-anchor="middle" class="subhead">Closed-Source Models</text>
+  <text x="58" y="190" class="cell">Prompting</text>
+  <text x="202" y="190" class="cell">GPT-4o</text>
+  <text x="456" y="190" class="cell">75.3</text>
+  <text x="546" y="190" class="cell">60.8</text>
+  <text x="636" y="190" class="cell">31.2</text>
+  <text x="726" y="190" class="cell">56.7</text>
+  <text x="816" y="190" class="cell">21.6</text>
+  <text x="906" y="190" class="cell">49.8</text>
+  <text x="996" y="190" class="cell">48.0</text>
+  <text x="58" y="218" class="cell">Prompting</text>
+  <text x="202" y="218" class="cell">Gemini-2.5-Pro</text>
+  <text x="456" y="218" class="cell">92.8</text>
+  <text x="546" y="218" class="cell">63.3</text>
+  <text x="636" y="218" class="cell">62.1</text>
+  <text x="726" y="218" class="cell">69.0</text>
+  <text x="816" y="218" class="cell">26.6</text>
+  <text x="906" y="218" class="cell">58.7</text>
+  <text x="996" y="218" class="cell">60.3</text>
+  <line x1="40" y1="236" x2="1140" y2="236" class="rule"/>
+
+  <rect x="40" y="237" width="1100" height="30" class="section"/>
+  <text x="517" y="258" text-anchor="middle" class="subhead">Qwen2.5-1.5B-Instruct</text>
+  <text x="58" y="291" class="cell">Prompting</text>
+  <text x="202" y="291" class="cell">Qwen2.5</text>
+  <text x="456" y="291" class="cell">5.9</text>
+  <text x="546" y="291" class="cell">5.5</text>
+  <text x="636" y="291" class="cell">3.3</text>
+  <text x="726" y="291" class="cell">9.7</text>
+  <text x="816" y="291" class="cell">4.2</text>
+  <text x="906" y="291" class="cell">0.0</text>
+  <text x="996" y="291" class="cell">4.1</text>
+  <text x="58" y="319" class="cell">Prompting</text>
+  <text x="202" y="319" class="cell">ReAct</text>
+  <text x="456" y="319" class="cell">17.4</text>
+  <text x="546" y="319" class="cell">20.5</text>
+  <text x="636" y="319" class="cell">15.7</text>
+  <text x="726" y="319" class="cell">6.2</text>
+  <text x="816" y="319" class="cell">7.7</text>
+  <text x="906" y="319" class="cell">2.0</text>
+  <text x="996" y="319" class="cell">12.8</text>
+  <text x="58" y="347" class="cell">Prompting</text>
+  <text x="202" y="347" class="cell">Reflexion</text>
+  <text x="456" y="347" class="cell">35.3</text>
+  <text x="546" y="347" class="cell">22.2</text>
+  <text x="636" y="347" class="cell">21.7</text>
+  <text x="726" y="347" class="cell">13.6</text>
+  <text x="816" y="347" class="cell">19.4</text>
+  <text x="906" y="347" class="cell">3.7</text>
+  <text x="996" y="347" class="cell">21.8</text>
+  <text x="58" y="375" class="cell">RL-Training</text>
+  <text x="202" y="375" class="cell">PPO (with critic)</text>
+  <text x="456" y="375" class="cell">64.8</text>
+  <text x="546" y="375" class="cell">40.5</text>
+  <text x="636" y="375" class="cell">57.1</text>
+  <text x="726" y="375" class="cell">60.6</text>
+  <text x="816" y="375" class="cell">46.4</text>
+  <text x="906" y="375" class="cell">47.4</text>
+  <text x="996" y="375" class="cell">54.4</text>
+  <text x="58" y="403" class="cell">RL-Training</text>
+  <text x="202" y="403" class="cell">RLOO</text>
+  <text x="456" y="403" class="cell">88.3</text>
+  <text x="546" y="403" class="cell">52.8</text>
+  <text x="636" y="403" class="cell">71.0</text>
+  <text x="726" y="403" class="cell">62.8</text>
+  <text x="816" y="403" class="cell">66.4</text>
+  <text x="906" y="403" class="cell">56.9</text>
+  <text x="996" y="403" class="cell">69.7</text>
+  <text x="58" y="431" class="cell">RL-Training</text>
+  <text x="202" y="431" class="cell">GRPO</text>
+  <text x="456" y="431" class="cell">85.3</text>
+  <text x="546" y="431" class="cell">53.7</text>
+  <text x="636" y="431" class="cell">84.5</text>
+  <text x="726" y="431" class="cell">78.2</text>
+  <text x="816" y="431" class="cell">59.7</text>
+  <text x="906" y="431" class="cell">53.5</text>
+  <text x="996" y="431" class="cell">72.8</text>
+  <text x="58" y="459" class="cell">RL-Training</text>
+  <text x="202" y="459" class="cell">GiGPO w/std</text>
+  <text x="456" y="459" class="cell">94.4</text>
+  <text x="546" y="459" class="cell">67.5</text>
+  <text x="636" y="459" class="cell">94.8</text>
+  <text x="726" y="459" class="cell bold">94.4</text>
+  <text x="816" y="459" class="cell">79.8</text>
+  <text x="906" y="459" class="cell">76.4</text>
+  <text x="996" y="459" class="cell">86.7</text>
+  <text x="58" y="487" class="cell">RL-Training</text>
+  <text x="202" y="487" class="cell">GiGPO w/o std</text>
+  <text x="456" y="487" class="cell">96.0</text>
+  <text x="546" y="487" class="cell">76.5</text>
+  <text x="636" y="487" class="cell">91.8</text>
+  <text x="726" y="487" class="cell">91.3</text>
+  <text x="816" y="487" class="cell">71.7</text>
+  <text x="906" y="487" class="cell">79.5</text>
+  <text x="996" y="487" class="cell">86.1</text>
+  <rect x="40" y="496" width="1100" height="27" class="highlight"/>
+  <text x="58" y="515" class="cell">RL-Training</text>
+  <text x="202" y="515" class="cell bold">Proposed</text>
+  <text x="456" y="515" class="cell bold">97.1</text>
+  <text x="546" y="515" class="cell bold">84.1</text>
+  <text x="636" y="515" class="cell bold">95.8</text>
+  <text x="726" y="515" class="cell">93.8</text>
+  <text x="816" y="515" class="cell bold">83.5</text>
+  <text x="906" y="515" class="cell bold">92.5</text>
+  <text x="996" y="515" class="cell bold">92.6</text>
+  <line x1="40" y1="533" x2="1140" y2="533" class="rule"/>
+
+  <rect x="40" y="534" width="1100" height="30" class="section"/>
+  <text x="517" y="555" text-anchor="middle" class="subhead">Qwen2.5-7B-Instruct</text>
+  <text x="58" y="588" class="cell">Prompting</text>
+  <text x="202" y="588" class="cell">Qwen2.5</text>
+  <text x="456" y="588" class="cell">33.4</text>
+  <text x="546" y="588" class="cell">21.6</text>
+  <text x="636" y="588" class="cell">19.3</text>
+  <text x="726" y="588" class="cell">6.9</text>
+  <text x="816" y="588" class="cell">2.8</text>
+  <text x="906" y="588" class="cell">3.2</text>
+  <text x="996" y="588" class="cell">14.8</text>
+  <text x="58" y="616" class="cell">Prompting</text>
+  <text x="202" y="616" class="cell">ReAct</text>
+  <text x="456" y="616" class="cell">48.5</text>
+  <text x="546" y="616" class="cell">35.4</text>
+  <text x="636" y="616" class="cell">34.3</text>
+  <text x="726" y="616" class="cell">13.2</text>
+  <text x="816" y="616" class="cell">18.2</text>
+  <text x="906" y="616" class="cell">17.6</text>
+  <text x="996" y="616" class="cell">31.2</text>
+  <text x="58" y="644" class="cell">Prompting</text>
+  <text x="202" y="644" class="cell">Reflexion</text>
+  <text x="456" y="644" class="cell">62.0</text>
+  <text x="546" y="644" class="cell">41.6</text>
+  <text x="636" y="644" class="cell">44.9</text>
+  <text x="726" y="644" class="cell">30.9</text>
+  <text x="816" y="644" class="cell">36.3</text>
+  <text x="906" y="644" class="cell">23.8</text>
+  <text x="996" y="644" class="cell">42.7</text>
+  <text x="58" y="672" class="cell">RL-Training</text>
+  <text x="202" y="672" class="cell">Best non-proposed</text>
+  <text x="456" y="672" class="cell">97.7</text>
+  <text x="546" y="672" class="cell">88.6</text>
+  <text x="636" y="672" class="cell bold">98.8</text>
+  <text x="726" y="672" class="cell">90.2</text>
+  <text x="816" y="672" class="cell">89.3</text>
+  <text x="906" y="672" class="cell">85.2</text>
+  <text x="996" y="672" class="cell">90.8</text>
+  <rect x="40" y="681" width="1100" height="27" class="highlight"/>
+  <text x="58" y="700" class="cell">RL-Training</text>
+  <text x="202" y="700" class="cell bold">Proposed</text>
+  <text x="456" y="700" class="cell bold">99.5</text>
+  <text x="546" y="700" class="cell bold">94.7</text>
+  <text x="636" y="700" class="cell">92.3</text>
+  <text x="726" y="700" class="cell bold">93.5</text>
+  <text x="816" y="700" class="cell bold">91.8</text>
+  <text x="906" y="700" class="cell bold">89.5</text>
+  <text x="996" y="700" class="cell bold">93.8</text>
+  <line x1="40" y1="719" x2="1140" y2="719" class="rule"/>
+  <text x="40" y="744" class="small">Task columns: Pick, Look, Clean, Heat, Cool, Pick2, and overall All.</text>
+</svg>
